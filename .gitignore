@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Local plans & env
+plan.md
+*.plan.md
+implementation_plan.md
+.env
+.env.*

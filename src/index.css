@@ -1,39 +1,23 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap");
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --black-gradient: linear-gradient(
-    144.39deg,
-    #ffffff -278.56%,
-    #6d6d6d -78.47%,
-    #11101d 91.61%
-  );
-  --card-shadow: 0px 20px 100px -10px rgba(66, 71, 91, 0.1);
+  --card-shadow: 0px 20px 100px -10px rgba(66, 71, 91, 0.15);
 }
 
-* {
+html {
   scroll-behavior: smooth;
 }
 
-/* gradient */
-/* new */
-.gradient-01 {
-  background-image: linear-gradient(
-    270deg,
-    hsl(295deg 76% 51%) 0%,
-    hsl(284deg 70% 73%) 26%,
-    hsl(257deg 70% 86%) 39%,
-    hsl(202deg 92% 90%) 50%,
-    hsl(215deg 77% 81%) 61%,
-    hsl(221deg 73% 70%) 74%,
-    hsl(220deg 76% 51%) 100%
-  );
-  filter: blur(125px);
+body {
+  background-color: #161927;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
 }
 
+/* Ambient Gradients (clamped blur <= 140px & non-interactive) */
 .gradient-01-1 {
   background-image: linear-gradient(
     270deg,
@@ -45,111 +29,45 @@
     hsl(197, 80%, 32%) 74%,
     hsl(192, 79%, 53%) 100%
   );
- filter: blur(112.278px);
- transform: rotate(145deg);
+  filter: blur(112px);
+  transform: rotate(145deg);
+  pointer-events: none;
 }
 
 .gradient-02 {
-  position: absolute;
-
   background: #8aec92;
   filter: blur(90px);
-   transform: rotate(55deg);
+  transform: rotate(55deg);
+  pointer-events: none;
 }
 
 .gradient-02-2 {
-  position: absolute;
-
   background: #f3fdf4;
-  filter: blur(99.5px);
+  filter: blur(100px);
   transform: rotate(25deg);
+  pointer-events: none;
 }
 
 .gradient-02-3 {
-  position: absolute;
-
   background: #f3fdf4;
-  filter: blur(199.5px);
+  filter: blur(140px);
   transform: rotate(25deg);
+  pointer-events: none;
 }
 
-.gradient-03 {
-  position: absolute;
-  width: 404px;
-  height: 800px;
-  left: 20%;
-  top: 5%;
-
-  background: rgba(149, 66, 232, 0.35);
-  filter: blur(175px);
-  transform: rotate(-114.2deg);
+.blue__gradient {
+  background: linear-gradient(180deg, rgba(188, 165, 255, 0) 0%, #214d76 100%);
+  filter: blur(123px);
+  pointer-events: none;
 }
 
-.gradient-04 {
-  position: absolute;
-  width: 304px;
-  height: 100vh;
-  left: 30%;
-  top: 10%;
-
-  background: rgba(45, 72, 152, 0.75);
-  filter: blur(200px);
-  transform: rotate(-53.13deg);
+.pink__gradient {
+  background: linear-gradient(90deg, #f4c4f3 0%, #fc67fa 100%);
+  filter: blur(140px);
+  pointer-events: none;
 }
 
-/* gradient for buttons */
-.gradient-05 {
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.04) 0%,
-    rgba(255, 255, 255, 0) 100%
-  );
-}
-
-.glassmorphism {
-  background: rgba(255, 255, 255, 0.25);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-}
-
-/* pinks */
-.gradient-06 {
-  position: absolute;
-  width: 450px;
-  height: 338px;
-  top: 0px;
-  right: 0px;
-  margin-top: 210px;
-
-  background: #B234BA;
-  filter: blur(189.5px);
-  transform: rotate(5deg);
-}
-
-/* linear colors */
-.hero-gradient {
-  background: linear-gradient(
-    97.86deg,
-    #a509ff 0%,
-    #34acc7 53.65%,
-    #a134c7 100%
-  );
-}
-
-/* dark blue */
-.footer-gradient {
-  position: absolute;
-  width: 500px;
-  height: 100px;
-  left: 37%;
-  bottom: 0;
-
-  background: #65c4fa;
-  filter: blur(150px);
-}
-
+/* Typography & Glass Surfaces */
 .text-gradient {
   background: radial-gradient(
     64.18% 64.18% at 71.16% 35.69%,
@@ -163,7 +81,6 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  text-fill-color: transparent;
 }
 
 .glass {
@@ -171,10 +88,8 @@
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(10px);
   border-radius: 20px;
-  border:1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow: 0 8px 32px 0 rgba(12, 173, 165, 0.37);
-  transform: rotate(90deg);
-
 }
 
 .glass2 {
@@ -182,39 +97,7 @@
   backdrop-filter: blur(7px);
   -webkit-backdrop-filter: blur(10px);
   border-radius: 20px;
-  border:1px solid rgba(255, 255, 255, 0.18);
-
-
-}
-
-.bg-black-gradient {
-  background: linear-gradient(
-    144.39deg,
-    #ffffff -278.56%,
-    #6d6d6d -78.47%,
-    #11101d 91.61%
-  );
-}
-
-.bg-black-gradient-2 {
-  background: linear-gradient(
-    -168.39deg,
-    #ffffff -278.56%,
-    #6d6d6d -78.47%,
-    #11101d 91.61%
-  );
-}
-
-.bg-gray-gradient {
-  background: linear-gradient(
-    153.47deg,
-    rgba(255, 255, 255, 0) -341.94%,
-    #14101d 95.11%
-  );
-}
-
-.bg-discount-gradient {
-  background: linear-gradient(125.17deg, #272727 0%, #11101d 100%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .box-shadow {
@@ -222,66 +105,16 @@
 }
 
 .sidebar {
-  -webkit-animation: slide-top 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-  animation: slide-top 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-}
-
-@-webkit-keyframes slide-top {
-  0% {
-    -webkit-transform: translateY(100px);
-    transform: translateY(100px);
-  }
-  100% {
-    -webkit-transform: translateY(0);
-    transform: translateY(0);
-  }
+  animation: slide-top 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
 }
 
 @keyframes slide-top {
   0% {
-    -webkit-transform: translateY(100px);
-    transform: translateY(100px);
+    opacity: 0;
+    transform: translateY(-12px);
   }
   100% {
-    -webkit-transform: translateY(0);
+    opacity: 1;
     transform: translateY(0);
   }
-}
-
-.feature-card:hover {
-  background: var(--black-gradient);
-  box-shadow: var(--card-shadow);
-}
-
-.feedback-container .feedback-card:last-child {
-  margin-right: 0px;
-}
-
-.feedback-card {
-  background: transparent;
-}
-
-.feedback-card:hover {
-  background: var(--black-gradient);
-}
-
-.blue__gradient {
-  background: linear-gradient(180deg, rgba(188, 165, 255, 0) 0%, #214d76 100%);
-  filter: blur(123px);
-}
-
-.pink__gradient {
-  background: linear-gradient(90deg, #f4c4f3 0%, #fc67fa 100%);
-  filter: blur(600px);
-}
-
-.ungu__gradient {
-  background: linear-gradient(90deg, #814bc9 0%, #613997 100%);
-  filter: blur(600px);
-}
-
-
-.white__gradient {
-  background: rgba(255, 255, 255, 0.6);
-  filter: blur(750px);
 }
