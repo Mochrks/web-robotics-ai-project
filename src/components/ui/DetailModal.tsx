@@ -108,11 +108,15 @@ const DetailModal = () => {
             <button
               type="button"
               onClick={handleClose}
-              className="w-full sm:w-auto rounded-xl border border-white/15 px-5 py-3 text-sm font-medium text-dimWhite transition hover:bg-white/10 hover:text-white"
+              className="w-full sm:w-auto sm:min-w-[140px] h-12 inline-flex items-center justify-center rounded-xl border border-white/15 px-6 text-sm font-semibold text-dimWhite transition hover:bg-white/10 hover:text-white cursor-pointer"
             >
               Close
             </button>
-            <Button variant="explore" onClick={handleRequestDemo} className="w-full sm:w-auto">
+            <Button
+              variant="explore"
+              onClick={handleRequestDemo}
+              className="w-full sm:w-auto sm:!min-w-[156px] !h-12 !px-6 !text-sm"
+            >
               Request Demo
             </Button>
           </div>

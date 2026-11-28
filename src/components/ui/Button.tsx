@@ -10,13 +10,13 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantClasses: Record<ButtonVariant, string> = {
   contact:
-    "bg-transparent border border-white rounded-none px-5 py-1.5 text-sm font-medium text-white hover:bg-white hover:text-primary active:scale-[0.98]",
+    "h-9 bg-transparent border border-white rounded-none px-5 text-sm font-medium text-white hover:bg-white hover:text-primary active:scale-[0.98]",
   explore:
-    "bg-[#E57949] rounded-tl-[20px] rounded-br-[20px] px-7 sm:px-8 py-3.5 sm:py-4 text-[15px] sm:text-base font-semibold text-white shadow-lg shadow-[#E57949]/20 hover:brightness-110 active:scale-[0.98]",
+    "h-[54px] min-w-[176px] bg-[#E57949] border border-transparent rounded-tl-[20px] rounded-br-[20px] px-7 text-[15px] font-semibold text-white shadow-lg shadow-[#E57949]/20 hover:brightness-110 active:scale-[0.98]",
   watch:
-    "bg-[#1B1A1A] rounded-tr-[20px] rounded-bl-[20px] px-6 sm:px-7 py-3.5 sm:py-4 text-[15px] sm:text-base font-semibold text-white shadow-md border border-white/10 hover:bg-[#2a2929] active:scale-[0.98]",
+    "h-[54px] min-w-[176px] bg-[#1B1A1A] border border-white/15 rounded-tr-[20px] rounded-bl-[20px] px-7 text-[15px] font-semibold text-white shadow-md hover:bg-[#2a2929] active:scale-[0.98]",
   "lets-try":
-    "bg-[#E57949] rounded-tl-[20px] rounded-tr-[20px] rounded-bl-[20px] px-9 py-4 text-base font-semibold text-white shadow-lg shadow-[#E57949]/20 hover:brightness-110 active:scale-[0.98]",
+    "h-[54px] min-w-[176px] bg-[#E57949] border border-transparent rounded-tl-[20px] rounded-tr-[20px] rounded-bl-[20px] px-8 text-[15px] font-semibold text-white shadow-lg shadow-[#E57949]/20 hover:brightness-110 active:scale-[0.98]",
 };
 
 const Button = ({
