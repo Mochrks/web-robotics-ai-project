@@ -4,6 +4,7 @@ import { useAppDispatch } from "../../store/hooks";
 import { openVideoModal, setActiveSection } from "../../store/slices/uiSlice";
 import styles from "../../styles/style";
 import { fadeIn, staggerContainer, textVariant, viewportConfig } from "../../utils/motion";
+import { scrollToSection } from "../../utils/smoothScroll";
 import Button from "../ui/Button";
 
 const Hero = () => {
@@ -11,8 +12,7 @@ const Hero = () => {
 
   const handleExploreClick = () => {
     dispatch(setActiveSection("product"));
-    const target = document.getElementById("product");
-    target?.scrollIntoView({ behavior: "smooth" });
+    scrollToSection("product");
   };
 
   return (
